@@ -1,1 +1,1 @@
-# AIP-assignment-1-GIFs
+# AIP-assignment-1-GIFs![p1.gif](Pictures/p1.gif)![p2.png](Pictures/p2.png)![p3.gif](Pictures/p3.gif)![p4.gif](Pictures/p4.gif)![p5.gif](Pictures/p5.gif)
